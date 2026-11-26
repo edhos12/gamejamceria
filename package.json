@@ -1,0 +1,17 @@
+{
+  "name": "jam-ceria",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jam Ceria - game belajar jam untuk anak",
+  "scripts": {
+    "apk:setup": "npx cap add android && node scripts/android-setup.js && npx cap sync android",
+    "apk:build": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}

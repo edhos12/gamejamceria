@@ -1,0 +1,8 @@
+{
+  "appId": "com.jamceria.app",
+  "appName": "Jam Ceria",
+  "webDir": "www",
+  "backgroundColor": "#bfe6ff",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#bfe6ff" }
+}

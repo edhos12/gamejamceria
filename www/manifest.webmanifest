@@ -1,0 +1,17 @@
+{
+  "name": "Jam Ceria - Petualangan Waktu Tik-Tok",
+  "short_name": "Jam Ceria",
+  "description": "Game belajar jam untuk anak: petualangan, cerita, dan puzzle bersama kucing Tik-Tok.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#bfe6ff",
+  "theme_color": "#bfe6ff",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

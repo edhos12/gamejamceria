@@ -1,0 +1,107 @@
+/* ===== Layar tambahan: Hub, Peta panjang, Cerita, Puzzle, Tab stiker ===== */
+#s-hub{background:var(--sky)}
+#s-stories{background:#fff0c9}
+#s-story{background:#ffe8cf}
+#s-puzzles{background:#ffd9ec}
+#s-puzzle{background:var(--cream)}
+.top.sticky{position:sticky;top:0;z-index:10;margin:-16px -18px 0;padding:16px 18px 10px;background:#8dd0ff}
+
+/* hub */
+.hubcards{display:flex;flex-direction:column;gap:16px;margin-top:22px}
+.hubcard{display:flex;align-items:center;gap:14px;text-align:left;width:100%;cursor:pointer;background:#fff;border:4px solid var(--ink);border-radius:28px;box-shadow:0 6px 0 var(--ink);padding:14px;transition:transform .08s,box-shadow .08s}
+.hubcard:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
+.hubcard .hi{flex:none;width:76px;height:76px;border-radius:22px;border:4px solid var(--ink);display:grid;place-items:center;font-size:42px}
+.hinfo{flex:1;min-width:0}
+.hinfo>b{display:block;font-family:var(--hf);font-size:24px;line-height:1.1}
+.hinfo>span{display:block;font-size:14px;margin:2px 0 8px;line-height:1.25}
+.hinfo .bar .track{height:14px}
+.hinfo .bar b{font-size:14px}
+
+/* peta panjang 20 level */
+#s-map .mission{margin-top:12px}
+.map-long{aspect-ratio:auto;margin:14px 0 10px}
+.map-long .island{inset:0 1%;border-radius:44px}
+.map-long .dot{position:absolute;width:9px;height:9px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--ink);opacity:.8;z-index:1}
+.decor{position:absolute;font-size:34px;line-height:1;z-index:1}
+
+/* cerita */
+.sgrid2{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin-top:14px}
+.scard{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 8px 10px;background:#fff;border:4px solid var(--ink);border-radius:22px;box-shadow:0 5px 0 var(--ink);cursor:pointer;font-family:var(--hf);text-align:center;line-height:1.1;font-size:16px;color:var(--ink);transition:transform .08s}
+.scard:active{transform:translateY(3px)}
+.scard.done{background:#d8f8e8}
+.scard.locked{background:var(--lav);opacity:.8}
+.snum{position:absolute;left:8px;top:8px;font-weight:800;font-size:15px;background:var(--yellow);border:3px solid var(--ink);border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
+.semoji{font-size:46px;line-height:1.1;margin-top:8px}
+.sstars{color:#e8a400;letter-spacing:2px;font-size:18px}
+.story-card{margin-top:14px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 14px}
+.shead{font-family:var(--hf);font-weight:800;font-size:21px;background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:0 16px}
+.scene{font-size:70px;line-height:1.1;animation:bob 3s ease-in-out infinite}
+.sclock{width:min(58%,210px)}
+.stime{font-family:var(--hf);font-weight:800;font-size:30px;line-height:1}
+.stime small{font-size:16px}
+.stext{font-size:19px;line-height:1.4;margin:4px 0 0}
+.sdots{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:16px 0}
+.sdots i{width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--ink)}
+.sdots i.on{background:var(--green)}
+.sdots i.cur{background:var(--yellow);transform:scale(1.35)}
+.story-btns{display:flex;gap:12px;margin-top:auto;align-items:center}
+.story-btns .btn{font-size:18px;padding:12px 14px}
+.story-btns .btn-big{flex:1;width:auto;font-size:24px}
+
+/* puzzle */
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.pcell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;aspect-ratio:1/1.12;background:#fff;border:4px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);cursor:pointer;color:var(--ink);padding:2px;line-height:1.1;transition:transform .08s}
+.pcell:active{transform:translateY(3px)}
+.pcell.done{background:#d8f8e8}
+.pcell.locked{background:var(--lav);opacity:.8}
+.pn{font-family:var(--hf);font-weight:800;font-size:24px}
+.pk{font-size:18px}
+.pcell .sstars{font-size:13px;letter-spacing:0}
+.legend{margin-top:18px;font-size:14px;line-height:1.5}
+.gh{margin:0;flex:1;text-align:center;font-family:var(--hf);font-size:24px;white-space:nowrap}
+.pz-target{display:flex;align-items:center;gap:14px;padding:10px 14px;margin:0 auto 14px;width:min(100%,340px)}
+.pz-target .clock-card.small{width:92px;flex:none;padding:6px;border-width:3px;border-radius:18px}
+.pboard{display:grid;gap:6px;width:min(100%,340px);margin:0 auto;background:var(--ink);padding:6px;border-radius:20px;box-shadow:0 6px 0 var(--ink2)}
+.pboard.n2{grid-template-columns:repeat(2,1fr)}
+.pboard.n3{grid-template-columns:repeat(3,1fr)}
+.ptile{position:relative;padding:0;border:0;background:#fff4e0;border-radius:10px;overflow:hidden;cursor:pointer;display:block;transition:transform .1s}
+.ptile svg{display:block;width:100%;height:auto}
+.ptile.sel{outline:5px solid var(--yellow);outline-offset:-5px;transform:scale(.94)}
+.ptile.ok::after{content:"";position:absolute;inset:0;border-radius:10px;box-shadow:inset 0 0 0 4px var(--green);pointer-events:none}
+.ptile.empty{background:rgba(255,255,255,.12);cursor:default;aspect-ratio:1/1}
+.ogrid{display:grid;gap:14px;margin-top:10px}
+.ocard{position:relative;background:#fff;border:4px solid var(--ink);border-radius:22px;box-shadow:0 5px 0 var(--ink);padding:8px;cursor:pointer;display:grid;place-items:center;min-height:90px;color:var(--ink)}
+.ocard.ok{background:var(--green)}
+.ocard .clock{width:100%}
+.odig{font-family:var(--hf);font-weight:800;font-size:clamp(28px,8.5vw,38px)}
+.obadge{position:absolute;right:-6px;top:-10px;min-width:32px;height:32px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);display:none;place-items:center;font-family:var(--hf);font-weight:800}
+.ocard.ok .obadge{display:grid}
+
+/* tab stiker & kartu emoji & opsi teks panjang */
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.tab{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:6px 2px;font-family:var(--hf);font-weight:800;font-size:15px;box-shadow:0 3px 0 var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.1;color:var(--ink)}
+.tab small{font-size:12px;opacity:.8}
+.tab.on{background:var(--yellow)}
+.emoji-card{align-self:center;font-size:68px;line-height:1;background:#fff;border:4px solid var(--ink);border-radius:30px;box-shadow:0 6px 0 var(--ink);padding:8px 24px;margin:0 auto 14px}
+.opts.txt .opt{font-size:clamp(18px,5.4vw,23px);padding:10px 14px;line-height:1.2}
+.opts.txt .opt .otext{color:var(--yellow)}
+.opts.txt .opt.ok .otext{color:var(--ink)}
+
+/* jam 24 jam, label format, tabel konversi */
+.clock-card{position:relative}
+.ftag{position:absolute;left:10px;top:-14px;z-index:2;background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:0 12px;font-family:var(--hf);font-weight:800;font-size:14px;line-height:1.5;color:var(--ink)}
+.ftag.f24{background:#9ad0ff}
+.c24 .ampm{display:flex;justify-content:center;gap:8px;margin-bottom:6px}
+.c24 .ampm span{display:inline-flex;align-items:center;gap:4px;padding:0 12px;border:3px solid var(--ink);border-radius:999px;font-family:var(--hf);font-weight:800;font-size:15px;background:#fff;opacity:.45;color:var(--ink)}
+.c24 .ampm span.on{background:var(--yellow);opacity:1}
+.c24 .ampm .ic{width:16px;height:16px}
+.sclock{position:relative}
+.sclock .c24{width:100%}
+.tblbtn{align-self:center;margin:12px auto 0;display:flex}
+.modal{max-height:88%;overflow-y:auto}
+.modal h3{margin:0 0 4px;font-family:var(--hf);font-size:16px}
+.tbl{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left}
+.tbl>div{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-content:start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 10px}
+.tbl>div h3{grid-column:1/3;text-align:center}
+.tbl span{font-size:14px}
+.tbl b{font-family:var(--hf);font-size:15px;color:#2f7fd8}
